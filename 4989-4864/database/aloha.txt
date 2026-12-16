@@ -1,0 +1,10 @@
+$st = $pdo->prepare('INSERT INTO etudiant (nom, prenom, email, promo) VALUES (?,?,?,?)');
+foreach ([
+    ['Rakoto', 'Andry', 'andry@example.mg', 'Promo 6'],
+    ['Rabe', 'Mialy', 'mialy@example.mg', 'Promo 6'],
+    ['Randria', 'Tiana', 'tiana@example.mg', 'Promo 5'],
+    ['Razafy', 'Hery', 'hery@example.mg', 'Promo 6'],
+    ['Johary', 'Julio', 'joharyjul@example.mg', 'Promo 6'],
+
+] as $row) { $st->execute($row); }
+echo "Base créée : database/moto.sqlite\n";
